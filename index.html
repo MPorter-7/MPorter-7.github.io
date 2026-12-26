@@ -39,7 +39,7 @@ nav a{color:var(--ink-2);padding-block:8px}
 .hero{padding-block:clamp(56px,10vw,112px) clamp(48px,8vw,96px);display:flex;flex-direction:column;gap:24px}
 .eyebrow{font:500 13px var(--mono);letter-spacing:.08em;color:var(--accent)}
 h1{margin:0;font:700 clamp(44px,8vw,96px)/.98 var(--display);letter-spacing:-.03em;max-width:15ch;text-wrap:balance}
-.lede{margin:0;font-size:clamp(18px,2vw,21px);color:var(--ink-2);max-width:60ch}
+h.lede{margin:0;font-size:clamp(18px,2vw,21px);color:var(--ink-2);max-width:60ch}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;font-size:16px;border:1px solid var(--line-2);color:var(--ink)}
 .btn:hover{color:var(--ink);border-color:var(--ink-3)}
@@ -100,7 +100,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <p class="lede">No-code developer building AI security tools and privacy-first apps. Here's everything I've built.</p>
     <div class="btns">
       <a class="btn primary" href="#platforms">See the projects</a>
-      <a class="btn" href="https://chosentech7.myshopify.com">Chosen Tech store</a>
       <a class="btn" href="https://github.com/MPorter-7">GitHub · MPorter-7</a>
     </div>
   </section>
@@ -132,7 +131,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
         <div class="btns"><a class="btn ghost" href="https://anchor-path.life/">anchor-path.life →</a></div>
       </article>
       <article class="card">
-        <div class="meta"><span class="pill">● Completed</span>Healing &amp; support</div>
+        <div class="meta"><span class="pill">● Completed</span>Healing & support</div>
         <h3>HarborLight</h3>
         <p>A quiet place to heal from trauma, grief, heartbreak, or emotional abuse. Twelve guided healing paths, a private journal, a boundaries tool, and a gentle guide that listens and reflects without diagnosing.</p>
         <div class="tags"><span>Supabase</span><span>Private journal</span><span>Vercel</span></div>
@@ -142,21 +141,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   </section>
 
   <section class="block" id="store">
-    <div class="head"><h2>Security tools for developers</h2><a href="https://chosentech7.myshopify.com">Sold at Chosen Tech →</a></div>
+    <div class="head"><h2>Security tools for developers</h2></div>
     <div class="grid">
       <article class="card">
         <div class="meta"><span class="pill">● Completed</span>Node.js · $99 one-time</div>
         <h3>Universal Bot Detection System</h3>
         <p>A production-ready bot detection engine that combines Cloudflare Turnstile verification, behavioral biometrics, and risk scoring to separate humans from bots.</p>
         <div class="tags"><span>Cloudflare Turnstile</span><span>Fraud prevention</span><span>MIT license</span></div>
-        <div class="btns"><a class="btn primary" href="https://chosentech7.myshopify.com/products/universal-bot-detection-system-v1-0-0">Buy · $99 →</a></div>
       </article>
       <article class="card">
         <div class="meta"><span class="pill">● Completed</span>Web security · $29.99</div>
         <h3>Security Headers Analyzer</h3>
         <p>A lightweight defensive tool that checks a site's HTTP security headers, including Content-Security-Policy, Strict-Transport-Security and X-Frame-Options, and flags what's missing.</p>
         <div class="tags"><span>HTTP headers</span><span>CSP · HSTS</span><span>Digital download</span></div>
-        <div class="btns"><a class="btn primary" href="https://chosentech7.myshopify.com/products/security-headers-analyzer-v1-0">Buy · $29.99 →</a></div>
       </article>
     </div>
   </section>
@@ -179,13 +176,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
         <div class="meta"><span class="pill">● Completed</span>AI knowledge platform</div>
         <h3>CheatSheetOS</h3>
         <p>An AI-powered universal cheat sheet and knowledge platform with an integrated Creator Marketplace.</p>
-        <div class="btns"><a class="btn ghost" href="https://cheatsheetos.ai.studio/">Open CheatSheetOS →</a></div>
       </article>
       <article class="card small">
         <div class="meta"><span class="pill">● Completed</span>AI sales agent</div>
         <h3>OmniLead AI</h3>
         <p>An AI sales agent that qualifies leads, searches for prospects, and schedules meetings on its own.</p>
-        <div class="btns"><a class="btn ghost" href="https://omnilead-ai.ai.studio/">Open OmniLead AI →</a></div>
       </article>
     </div>
   </section>
@@ -216,7 +211,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 </div>
 </main>
 
-<footer><div class="wrap"><span>© 2026 Matt Porter</span><span>Chosen Tech · Built independently</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Matt Porter</span><span>Built independently</span></div></footer>
 
 <script>
 document.getElementById('copy-email').addEventListener('click', function(){
