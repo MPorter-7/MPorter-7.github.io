@@ -8,6 +8,11 @@
 <meta property="og:description" content="Matt Porter builds tools that spot threats and protect people: scam checking, privacy-first apps, healing support and bot defense.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mporter-7.github.io/">
+<meta property="og:image" content="https://mporter-7.github.io/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>Matt Porter</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -87,7 +92,12 @@ h3{margin:0;font-weight:700;font-size:clamp(26px,3vw,34px);line-height:1.1;font-
 .project.lead{grid-template-columns:1fr;gap:20px;background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--shield);border-radius:6px;padding:clamp(26px,4vw,48px);margin-block:24px 8px}
 .project.lead h3{font-size:clamp(30px,5vw,56px)}
 .project.lead .body p:not(.uses){font-size:clamp(18px,1.8vw,21px)}
-
+.shot{display:block;margin-top:20px;max-width:480px;border-radius:6px;overflow:hidden;border:1px solid var(--rule)}
+.shot img{display:block;width:100%;height:auto}
+.shot:hover{border-color:var(--shield)}
+.project.lead{grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:start}
+.project.lead .shot{max-width:none}
+@media (max-width:860px){.project.lead{grid-template-columns:1fr!important}}
 .about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(20px,4vw,56px);padding-top:24px}
 .about p{margin:0 0 18px;color:var(--ink-2);max-width:58ch}
 .me img{display:block;width:100%;max-width:300px;height:auto;border-radius:8px;border:1px solid var(--rule);margin-bottom:22px}
@@ -149,7 +159,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
     <article class="project lead">
       <div class="id">
-        <div><h3>ThreatShield Alpha</h3><p class="kind"><span class="live">Live</span>Free scam checker</p></div>
+        <div><h3>ThreatShield Alpha</h3><p class="kind"><span class="live">Live</span>Free scam checker</p>
+        <a class="shot" href="https://threatshieldalpha.net"><img src="shots/threatshield.jpg" width="960" height="600" loading="lazy" alt="Home page of threatshieldalpha.net"></a>
+      </div>
       </div>
       <div class="body">
         <p>Check a suspicious link, message or website, find out whether an unfamiliar business is real, and get clear next steps when something is off.</p>
@@ -160,7 +172,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
     <article class="project">
       <div class="id">
-        <div><h3>EchoTrace</h3><p class="kind"><span class="live">Live</span>Privacy app</p></div>
+        <div><h3>EchoTrace</h3><p class="kind"><span class="live">Live</span>Privacy app</p>
+        <a class="shot" href="https://echo-trace.com"><img src="shots/echotrace.jpg" width="960" height="600" loading="lazy" alt="Home page of echo-trace.com"></a>
+      </div>
       </div>
       <div class="body">
         <p>A privacy-first workspace for piecing your own digital history back together: a private timeline, guided public search, and full data export or deletion. Built for self-recovery, not surveillance.</p>
@@ -171,7 +185,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
     <article class="project">
       <div class="id">
-        <div><h3>HarborLight</h3><p class="kind"><span class="live">Live</span>Healing and support</p></div>
+        <div><h3>HarborLight</h3><p class="kind"><span class="live">Live</span>Healing and support</p>
+        <a class="shot" href="https://harbor-light.help"><img src="shots/harborlight.jpg" width="960" height="600" loading="lazy" alt="Home page of harbor-light.help"></a>
+      </div>
       </div>
       <div class="body">
         <p>A quiet place to heal from trauma, grief, heartbreak, or emotional abuse. Twelve guided healing paths, a private journal, a boundaries tool, and a gentle guide that listens and reflects without diagnosing.</p>
@@ -185,7 +201,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <div class="sec-head"><h2>Bot defense</h2><span class="count">1 live website</span></div>
     <article class="project">
       <div class="id">
-        <div><h3>Universal Bot Detector</h3><p class="kind"><span class="live">Live</span>Developer tool</p></div>
+        <div><h3>Universal Bot Detector</h3><p class="kind"><span class="live">Live</span>Developer tool</p>
+        <a class="shot" href="https://botdetect.live"><img src="shots/botdetect.jpg" width="960" height="600" loading="lazy" alt="Home page of botdetect.live"></a>
+      </div>
       </div>
       <div class="body">
         <p>Three-layer bot detection that combines Cloudflare Turnstile, behavioral analysis and timing patterns to separate humans from bots. It drops into a site with two lines of code.</p>
