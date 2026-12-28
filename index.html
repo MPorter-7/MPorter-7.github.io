@@ -90,6 +90,7 @@ h3{margin:0;font-weight:700;font-size:clamp(26px,3vw,34px);line-height:1.1;font-
 
 .about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(20px,4vw,56px);padding-top:24px}
 .about p{margin:0 0 18px;color:var(--ink-2);max-width:58ch}
+.me img{display:block;width:100%;max-width:300px;height:auto;border-radius:8px;border:1px solid var(--rule);margin-bottom:22px}
 .about p.open{color:var(--ink);font-weight:600;font-size:clamp(19px,2vw,22px);line-height:1.45}
 
 .contact{background:var(--panel);border-top:1px solid var(--rule)}
@@ -197,7 +198,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   <section class="sec" id="about">
     <div class="sec-head"><h2>About</h2></div>
     <div class="about">
-      <p class="open">I'm open to opportunities that align with keeping people safe online and helping others.</p>
+      <div class="me">
+        <img src="matt-porter.jpg" width="320" height="320" alt="Matt Porter in a dark hat, white collared shirt and grey suit jacket">
+        <p class="open">I'm open to opportunities that align with keeping people safe online and helping others.</p>
+      </div>
       <div>
         <p>I'm a no-code developer working across cybersecurity, AI, and OSINT. I build and ship my own products end to end, from detection engines and bot defense to privacy tools that put people back in control of their data.</p>
       </div>
