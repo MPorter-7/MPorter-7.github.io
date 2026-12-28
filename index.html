@@ -38,11 +38,6 @@ nav a:hover{color:var(--ink);text-decoration:underline}
 
 /* hero */
 .hero{padding-block:clamp(40px,8vw,96px) clamp(56px,9vw,112px)}
-.hoist{display:flex;align-items:flex-start;gap:clamp(6px,1.2vw,14px);margin-bottom:clamp(28px,5vw,52px)}
-.hoist figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px}
-.hoist svg{width:clamp(58px,10vw,118px);height:auto;display:block;filter:drop-shadow(0 1px 0 var(--rule))}
-.hoist figcaption{font-weight:700;font-size:15px;color:var(--ink-3)}
-.hoist-note{align-self:center;margin-left:clamp(8px,2vw,24px);font-size:15px;color:var(--ink-3);max-width:20ch;line-height:1.4}
 h1{margin:0;font-weight:800;font-size:clamp(44px,8.2vw,108px);line-height:.95;letter-spacing:-.02em;font-variation-settings:"wdth" 118;max-width:13ch;text-wrap:balance}
 .lede{margin:clamp(22px,3vw,32px) 0 0;font-size:clamp(19px,2.1vw,23px);color:var(--ink-2);max-width:46ch}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
@@ -60,16 +55,14 @@ h2{margin:0;font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.1;font-
 /* project rows */
 .project{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);padding-block:clamp(28px,4vw,44px);border-bottom:1px solid var(--rule)}
 .project:last-child{border-bottom:0}
-.id{display:flex;gap:18px;align-items:flex-start}
-.id svg{width:64px;flex:none;height:auto;margin-top:6px;filter:drop-shadow(0 1px 0 var(--rule))}
+.id{display:block}
 h3{margin:0;font-weight:700;font-size:clamp(26px,3vw,34px);line-height:1.1;font-variation-settings:"wdth" 110}
 .kind{margin:6px 0 0;font-size:16px;color:var(--ink-3)}
 .body p{margin:0;color:var(--ink-2);max-width:58ch}
 .body .uses{margin:14px 0 0;font-size:15px;color:var(--ink-3)}
 .links{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:18px;font-weight:600}
 .project.lead{grid-template-columns:1fr;background:var(--white);border:0;border-left:8px solid var(--blue);padding:clamp(26px,4vw,48px);margin-block:24px 8px}
-.project.lead .id svg{width:clamp(72px,9vw,104px)}
-.project.lead h3{font-size:clamp(30px,5vw,56px)}
+.project.lead .project.lead h3{font-size:clamp(30px,5vw,56px)}
 .project.lead{gap:20px}
 .project.lead .body p:not(.uses){font-size:clamp(18px,1.8vw,21px)}
 
@@ -93,24 +86,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
 @media (max-width:760px){
   .project,.about,.contact .wrap{grid-template-columns:1fr}
-  .hoist-note{display:none}
-}
+  }
 </style>
 </head>
 <body>
-
-<!-- Signal flag shapes, reused across the page -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="f-S" viewBox="0 0 90 60"><rect width="90" height="60" fill="#fff"/><rect x="30" y="20" width="30" height="20" fill="#1F4E9C"/></symbol>
-    <symbol id="f-A" viewBox="0 0 90 60"><path d="M0 0H45V60H0Z" fill="#fff"/><path d="M45 0H90L66 30L90 60H45Z" fill="#1F4E9C"/></symbol>
-    <symbol id="f-F" viewBox="0 0 90 60"><rect width="90" height="60" fill="#fff"/><path d="M45 0L90 30L45 60L0 30Z" fill="#C8202E"/></symbol>
-    <symbol id="f-E" viewBox="0 0 90 60"><rect width="90" height="30" fill="#1F4E9C"/><rect y="30" width="90" height="30" fill="#C8202E"/></symbol>
-    <symbol id="f-T" viewBox="0 0 90 60"><rect width="30" height="60" fill="#C8202E"/><rect x="30" width="30" height="60" fill="#fff"/><rect x="60" width="30" height="60" fill="#1F4E9C"/></symbol>
-    <symbol id="f-H" viewBox="0 0 90 60"><rect width="45" height="60" fill="#fff"/><rect x="45" width="45" height="60" fill="#C8202E"/></symbol>
-    <symbol id="f-U" viewBox="0 0 90 60"><rect width="90" height="60" fill="#fff"/><rect width="45" height="30" fill="#C8202E"/><rect x="45" y="30" width="45" height="30" fill="#C8202E"/></symbol>
-  </defs>
-</svg>
 
 <header class="top"><div class="wrap">
   <a class="name" href="#top">Matt Porter</a>
@@ -125,13 +104,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <main id="top">
 <div class="wrap">
   <section class="hero">
-    <div class="hoist" role="img" aria-label="The word SAFE spelled in maritime signal flags">
-      <figure><svg viewBox="0 0 90 60"><use href="#f-S"/></svg><figcaption>S</figcaption></figure>
-      <figure><svg viewBox="0 0 90 60"><use href="#f-A"/></svg><figcaption>A</figcaption></figure>
-      <figure><svg viewBox="0 0 90 60"><use href="#f-F"/></svg><figcaption>F</figcaption></figure>
-      <figure><svg viewBox="0 0 90 60"><use href="#f-E"/></svg><figcaption>E</figcaption></figure>
-      <p class="hoist-note">Spelled in maritime signal flags, the oldest way of warning others at sea.</p>
-    </div>
     <h1>I build tools that spot threats and protect people.</h1>
     <p class="lede">No-code developer building AI security tools and privacy-first apps. Here's everything I've built.</p>
     <div class="actions">
@@ -145,7 +117,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
     <article class="project lead">
       <div class="id">
-        <svg viewBox="0 0 90 60" role="img" aria-label="Signal flag T"><use href="#f-T"/></svg>
         <div><h3>ThreatShield Alpha</h3><p class="kind">Free scam checker</p></div>
       </div>
       <div class="body">
@@ -157,7 +128,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
     <article class="project">
       <div class="id">
-        <svg viewBox="0 0 90 60" role="img" aria-label="Signal flag E"><use href="#f-E"/></svg>
         <div><h3>EchoTrace</h3><p class="kind">Privacy app</p></div>
       </div>
       <div class="body">
@@ -169,7 +139,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
     <article class="project">
       <div class="id">
-        <svg viewBox="0 0 90 60" role="img" aria-label="Signal flag H"><use href="#f-H"/></svg>
         <div><h3>HarborLight</h3><p class="kind">Healing and support</p></div>
       </div>
       <div class="body">
@@ -184,7 +153,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <div class="sec-head"><h2>Bot defense</h2><span class="count">1 live website</span></div>
     <article class="project">
       <div class="id">
-        <svg viewBox="0 0 90 60" role="img" aria-label="Signal flag U"><use href="#f-U"/></svg>
         <div><h3>Universal Bot Detector</h3><p class="kind">Developer tool</p></div>
       </div>
       <div class="body">
