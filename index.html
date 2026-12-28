@@ -3,88 +3,120 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Matt Porter builds tools that spot threats and protect people: AI threat detection, privacy-first apps, and developer security tools.">
+<meta name="description" content="Matt Porter builds tools that spot threats and protect people: scam checking, privacy-first apps, healing support and bot defense.">
 <meta property="og:title" content="Matt Porter">
-<meta property="og:description" content="Matt Porter builds tools that spot threats and protect people: AI threat detection, privacy-first apps, and developer security tools.">
+<meta property="og:description" content="Matt Porter builds tools that spot threats and protect people: scam checking, privacy-first apps, healing support and bot defense.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mporter-7.github.io/">
 <title>Matt Porter</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
 <style>
 :root{
-  color-scheme:dark;
-  --bg:#101311; --surface:#171B18; --well:#0C0F0D;
-  --line:#262B27; --line-2:#3A403B;
-  --ink:#ECE8DF; --ink-2:#C9C4B8; --ink-3:#9A958A;
-  --accent:#F0B24A; --accent-hi:#FFD08A; --on-accent:#15130E;
-  --ok-bg:#1F3A2A; --ok:#8FE0AE;
-  --display:'Bricolage Grotesque',Georgia,serif;
-  --body:'IBM Plex Sans',ui-sans-serif,system-ui,sans-serif;
-  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --paper:#EDF1F3; --paper-2:#E1E7EA;
+  --ink:#0E2540; --ink-2:#3B4F66; --ink-3:#66778A;
+  --rule:#C3CDD5;
+  --red:#C8202E; --blue:#1F4E9C; --yellow:#F2C230; --white:#FFFFFF;
+  --font:'Archivo',ui-sans-serif,system-ui,sans-serif;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body)}
-a{color:var(--accent);text-decoration:none}
-a:hover{color:var(--accent-hi)}
-a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1180px;margin:0 auto;padding-inline:clamp(16px,5vw,64px)}
-header.top{border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-block:20px}
-.mark{display:flex;align-items:center;gap:10px;color:var(--ink);font:500 15px var(--mono)}
-.mark i{width:11px;height:11px;border-radius:3px;background:var(--accent);display:block}
-nav{display:flex;gap:clamp(14px,3vw,32px);flex-wrap:wrap;font-size:15px;font-weight:500}
-nav a{color:var(--ink-2);padding-block:8px}
-.hero{padding-block:clamp(56px,10vw,112px) clamp(48px,8vw,96px);display:flex;flex-direction:column;gap:24px}
-.eyebrow{font:500 13px var(--mono);letter-spacing:.08em;color:var(--accent)}
-h1{margin:0;font:700 clamp(44px,8vw,96px)/.98 var(--display);letter-spacing:-.03em;max-width:15ch;text-wrap:balance}
-.lede{margin:0;font-size:clamp(18px,2vw,21px);color:var(--ink-2);max-width:60ch}
-.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;font-size:16px;border:1px solid var(--line-2);color:var(--ink)}
-.btn:hover{color:var(--ink);border-color:var(--ink-3)}
-.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.btn.primary:hover{background:var(--accent-hi);color:var(--on-accent)}
-.btn.ghost{border-color:var(--accent);color:var(--accent)}
-.btn.todo{color:var(--ink-3);border-style:dashed;font-family:var(--mono);font-size:14px;font-weight:500}
-section.block{padding-block:0 clamp(56px,8vw,96px)}
-.head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:36px;margin-bottom:32px}
-h2{margin:0;font:700 clamp(32px,4vw,44px)/1.1 var(--display);letter-spacing:-.02em}
-.head span,.head a{font:500 14px var(--mono);color:var(--ink-3)}
-.head a{color:var(--accent)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
-.grid.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:clamp(24px,3vw,36px);display:flex;flex-direction:column;gap:16px}
-.card.feature{grid-column:1/-1}
-.meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font:500 13px var(--mono);color:var(--ink-3)}
-.pill{padding:5px 11px;border-radius:999px;background:var(--ok-bg);color:var(--ok)}
-h3{margin:0;font:700 clamp(26px,3vw,34px)/1.15 var(--display);letter-spacing:-.02em}
-.feature h3{font-size:clamp(32px,4vw,44px)}
-.card p{margin:0;color:var(--ink-2)}
-.tags{display:flex;flex-wrap:wrap;gap:8px;font:13px var(--mono);color:var(--ink-2)}
-.tags span{padding:5px 10px;border-radius:6px;border:1px solid #333933}
-.card .btns{margin-top:auto;padding-top:4px}
-.small h3{font-size:24px}
-.small p{font-size:16px}
-.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px 48px;border-top:1px solid var(--line);padding-top:36px}
-.about p{margin:0 0 16px;color:var(--ink-2);font-size:18px;max-width:62ch}
-.todo-text{color:var(--ink-3);font-family:var(--mono);font-size:15px}
-.contact{background:var(--accent);color:var(--on-accent);border-radius:16px;padding:clamp(28px,5vw,56px);display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.contact h2{color:var(--on-accent)}
-.contact p{margin:8px 0 0;font-size:18px}
-.contact .btn{border:2px solid var(--on-accent);color:var(--on-accent)}
-.contact button.btn{background:none;font:inherit;font-weight:600;font-size:16px;cursor:pointer}
-.contact .btn.dark{user-select:all;background:var(--on-accent);color:var(--ink)}
-footer{border-top:1px solid var(--line)}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:28px;font:14px var(--mono);color:var(--ink-3)}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--font);font-variation-settings:"wdth" 100}
+a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--red)}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1160px;margin:0 auto;padding-inline:clamp(18px,5vw,64px)}
+
+/* header */
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:22px}
+.name{font-weight:700;font-stretch:125%;font-variation-settings:"wdth" 125;color:var(--ink);text-decoration:none;font-size:17px;letter-spacing:.01em}
+nav{display:flex;gap:clamp(14px,3vw,30px);flex-wrap:wrap;font-size:16px}
+nav a{color:var(--ink-2);text-decoration:none;padding-block:6px}
+nav a:hover{color:var(--ink);text-decoration:underline}
+
+/* hero */
+.hero{padding-block:clamp(40px,8vw,96px) clamp(56px,9vw,112px)}
+.hoist{display:flex;align-items:flex-start;gap:clamp(6px,1.2vw,14px);margin-bottom:clamp(28px,5vw,52px)}
+.hoist figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:8px}
+.hoist svg{width:clamp(58px,10vw,118px);height:auto;display:block;filter:drop-shadow(0 1px 0 var(--rule))}
+.hoist figcaption{font-weight:700;font-size:15px;color:var(--ink-3)}
+.hoist-note{align-self:center;margin-left:clamp(8px,2vw,24px);font-size:15px;color:var(--ink-3);max-width:20ch;line-height:1.4}
+h1{margin:0;font-weight:800;font-size:clamp(44px,8.2vw,108px);line-height:.95;letter-spacing:-.02em;font-variation-settings:"wdth" 118;max-width:13ch;text-wrap:balance}
+.lede{margin:clamp(22px,3vw,32px) 0 0;font-size:clamp(19px,2.1vw,23px);color:var(--ink-2);max-width:46ch}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font:600 16px var(--font);text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;border-radius:3px;cursor:pointer}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn.solid:hover{background:var(--blue);border-color:var(--blue);color:var(--white)}
+
+/* sections */
+.sec{padding-bottom:clamp(64px,9vw,112px)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:3px solid var(--ink);padding-top:18px;margin-bottom:8px}
+h2{margin:0;font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.1;font-variation-settings:"wdth" 118;letter-spacing:-.01em}
+.count{font-size:16px;color:var(--ink-3)}
+
+/* project rows */
+.project{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);padding-block:clamp(28px,4vw,44px);border-bottom:1px solid var(--rule)}
+.project:last-child{border-bottom:0}
+.id{display:flex;gap:18px;align-items:flex-start}
+.id svg{width:64px;flex:none;height:auto;margin-top:6px;filter:drop-shadow(0 1px 0 var(--rule))}
+h3{margin:0;font-weight:700;font-size:clamp(26px,3vw,34px);line-height:1.1;font-variation-settings:"wdth" 110}
+.kind{margin:6px 0 0;font-size:16px;color:var(--ink-3)}
+.body p{margin:0;color:var(--ink-2);max-width:58ch}
+.body .uses{margin:14px 0 0;font-size:15px;color:var(--ink-3)}
+.links{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:18px;font-weight:600}
+.project.lead{grid-template-columns:1fr;background:var(--white);border:0;border-left:8px solid var(--blue);padding:clamp(26px,4vw,48px);margin-block:24px 8px}
+.project.lead .id svg{width:clamp(72px,9vw,104px)}
+.project.lead h3{font-size:clamp(30px,5vw,56px)}
+.project.lead{gap:20px}
+.project.lead .body p:not(.uses){font-size:clamp(18px,1.8vw,21px)}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(20px,4vw,56px);padding-top:24px}
+.about p{margin:0 0 18px;color:var(--ink-2);max-width:58ch}
+.about p.open{color:var(--ink);font-weight:600;font-size:clamp(19px,2vw,22px);line-height:1.45}
+
+/* contact */
+.contact{background:var(--ink);color:var(--paper)}
+.contact .wrap{padding-block:clamp(56px,8vw,96px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(20px,4vw,56px);align-items:end}
+.contact h2{color:var(--white)}
+.contact p{margin:12px 0 0;color:#B7C4D2;max-width:40ch}
+.mail{display:block;font-weight:700;font-size:clamp(22px,3.4vw,38px);line-height:1.15;color:var(--yellow);text-decoration:none;word-break:break-word;font-variation-settings:"wdth" 105}
+.mail:hover{color:var(--white);text-decoration:underline}
+.contact .actions{margin-top:22px}
+.contact .btn{border-color:var(--paper);color:var(--paper)}
+.contact .btn:hover{background:var(--paper);color:var(--ink)}
+footer{background:var(--ink);color:#8FA0B2;border-top:1px solid #23395A}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:24px;font-size:15px}
+
+@media (max-width:760px){
+  .project,.about,.contact .wrap{grid-template-columns:1fr}
+  .hoist-note{display:none}
+}
 </style>
 </head>
 <body>
+
+<!-- Signal flag shapes, reused across the page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="f-S" viewBox="0 0 90 60"><rect width="90" height="60" fill="#fff"/><rect x="30" y="20" width="30" height="20" fill="#1F4E9C"/></symbol>
+    <symbol id="f-A" viewBox="0 0 90 60"><path d="M0 0H45V60H0Z" fill="#fff"/><path d="M45 0H90L66 30L90 60H45Z" fill="#1F4E9C"/></symbol>
+    <symbol id="f-F" viewBox="0 0 90 60"><rect width="90" height="60" fill="#fff"/><path d="M45 0L90 30L45 60L0 30Z" fill="#C8202E"/></symbol>
+    <symbol id="f-E" viewBox="0 0 90 60"><rect width="90" height="30" fill="#1F4E9C"/><rect y="30" width="90" height="30" fill="#C8202E"/></symbol>
+    <symbol id="f-T" viewBox="0 0 90 60"><rect width="30" height="60" fill="#C8202E"/><rect x="30" width="30" height="60" fill="#fff"/><rect x="60" width="30" height="60" fill="#1F4E9C"/></symbol>
+    <symbol id="f-H" viewBox="0 0 90 60"><rect width="45" height="60" fill="#fff"/><rect x="45" width="45" height="60" fill="#C8202E"/></symbol>
+    <symbol id="f-U" viewBox="0 0 90 60"><rect width="90" height="60" fill="#fff"/><rect width="45" height="30" fill="#C8202E"/><rect x="45" y="30" width="45" height="30" fill="#C8202E"/></symbol>
+  </defs>
+</svg>
+
 <header class="top"><div class="wrap">
-  <a class="mark" href="#top"><i></i>Matt Porter</a>
+  <a class="name" href="#top">Matt Porter</a>
   <nav aria-label="Main">
-    <a href="#platforms">Platforms</a>
-    <a href="#store">Bot defense</a>
+    <a href="#work">Projects</a>
+    <a href="#defense">Bot defense</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -93,82 +125,101 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <main id="top">
 <div class="wrap">
   <section class="hero">
-    <div class="eyebrow">// SECURITY · AI · PRIVACY · WELLBEING</div>
-    <h1>Matt Porter builds tools that spot threats and protect people.</h1>
+    <div class="hoist" role="img" aria-label="The word SAFE spelled in maritime signal flags">
+      <figure><svg viewBox="0 0 90 60"><use href="#f-S"/></svg><figcaption>S</figcaption></figure>
+      <figure><svg viewBox="0 0 90 60"><use href="#f-A"/></svg><figcaption>A</figcaption></figure>
+      <figure><svg viewBox="0 0 90 60"><use href="#f-F"/></svg><figcaption>F</figcaption></figure>
+      <figure><svg viewBox="0 0 90 60"><use href="#f-E"/></svg><figcaption>E</figcaption></figure>
+      <p class="hoist-note">Spelled in maritime signal flags, the oldest way of warning others at sea.</p>
+    </div>
+    <h1>I build tools that spot threats and protect people.</h1>
     <p class="lede">No-code developer building AI security tools and privacy-first apps. Here's everything I've built.</p>
-    <div class="btns">
-      <a class="btn primary" href="#platforms">See the projects</a>
-      <a class="btn" href="https://github.com/MPorter-7">GitHub · MPorter-7</a>
+    <div class="actions">
+      <a class="btn solid" href="#work">See the projects</a>
+      <a class="btn" href="https://github.com/MPorter-7">GitHub profile</a>
     </div>
   </section>
 
-  <section class="block" id="platforms">
-    <div class="head"><h2>Platforms</h2><span>3 completed</span></div>
-    <div class="grid">
-      <article class="card feature">
-        <div class="meta"><span class="pill">● Completed</span>Scam checker</div>
-        <h3>ThreatShield Alpha</h3>
-        <p>A free scam checker and investigation service. Check a suspicious link, message or website, find out whether an unfamiliar business is real, and get clear next steps when something is off.</p>
-        <div class="tags"><span>Scam &amp; phishing checks</span><span>Business verification</span><span>Claude AI</span></div>
-        <div class="btns"><a class="btn primary" href="https://threatshieldalpha.net">Visit threatshieldalpha.net →</a></div>
-      </article>
-    </div>
-    <div class="grid three" style="margin-top:24px">
-      <article class="card">
-        <div class="meta"><span class="pill">● Completed</span>Privacy app</div>
-        <h3>EchoTrace</h3>
-        <p>A privacy-first workspace for reconstructing your own digital history: a private timeline, guided public search, and full data export or deletion. Built for self-recovery, not surveillance.</p>
-        <div class="tags"><span>Supabase auth</span><span>Row-level security</span><span>Export / delete</span></div>
-        <div class="btns"><a class="btn ghost" href="https://echo-trace.com">echo-trace.com →</a><a class="btn" href="https://github.com/MPorter-7/echo-trace">GitHub</a></div>
-      </article>
-      <article class="card">
-        <div class="meta"><span class="pill">● Completed</span>Healing & support</div>
-        <h3>HarborLight</h3>
+  <section class="sec" id="work">
+    <div class="sec-head"><h2>Projects</h2><span class="count">3 live websites</span></div>
+
+    <article class="project lead">
+      <div class="id">
+        <svg viewBox="0 0 90 60" role="img" aria-label="Signal flag T"><use href="#f-T"/></svg>
+        <div><h3>ThreatShield Alpha</h3><p class="kind">Free scam checker</p></div>
+      </div>
+      <div class="body">
+        <p>Check a suspicious link, message or website, find out whether an unfamiliar business is real, and get clear next steps when something is off.</p>
+        <p class="uses">Scam and phishing checks, business verification, Claude AI</p>
+        <div class="links"><a href="https://threatshieldalpha.net">Visit threatshieldalpha.net</a></div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="id">
+        <svg viewBox="0 0 90 60" role="img" aria-label="Signal flag E"><use href="#f-E"/></svg>
+        <div><h3>EchoTrace</h3><p class="kind">Privacy app</p></div>
+      </div>
+      <div class="body">
+        <p>A privacy-first workspace for piecing your own digital history back together: a private timeline, guided public search, and full data export or deletion. Built for self-recovery, not surveillance.</p>
+        <p class="uses">Supabase sign-in, row-level security, export and delete</p>
+        <div class="links"><a href="https://echo-trace.com">Visit echo-trace.com</a><a href="https://github.com/MPorter-7/echo-trace">View the code on GitHub</a></div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="id">
+        <svg viewBox="0 0 90 60" role="img" aria-label="Signal flag H"><use href="#f-H"/></svg>
+        <div><h3>HarborLight</h3><p class="kind">Healing and support</p></div>
+      </div>
+      <div class="body">
         <p>A quiet place to heal from trauma, grief, heartbreak, or emotional abuse. Twelve guided healing paths, a private journal, a boundaries tool, and a gentle guide that listens and reflects without diagnosing.</p>
-        <div class="tags"><span>Supabase</span><span>Private journal</span><span>Vercel</span></div>
-        <div class="btns"><a class="btn ghost" href="https://harbor-light.help">harbor-light.help →</a></div>
-      </article>
-    </div>
+        <p class="uses">Supabase, private journal, Vercel</p>
+        <div class="links"><a href="https://harbor-light.help">Visit harbor-light.help</a></div>
+      </div>
+    </article>
   </section>
 
-  <section class="block" id="store">
-    <div class="head"><h2>Bot defense</h2><span>1 completed</span></div>
-    <div class="grid">
-      <article class="card">
-        <div class="meta"><span class="pill">● Completed</span>Developer tool</div>
-        <h3>Universal Bot Detector</h3>
+  <section class="sec" id="defense">
+    <div class="sec-head"><h2>Bot defense</h2><span class="count">1 live website</span></div>
+    <article class="project">
+      <div class="id">
+        <svg viewBox="0 0 90 60" role="img" aria-label="Signal flag U"><use href="#f-U"/></svg>
+        <div><h3>Universal Bot Detector</h3><p class="kind">Developer tool</p></div>
+      </div>
+      <div class="body">
         <p>Three-layer bot detection that combines Cloudflare Turnstile, behavioral analysis and timing patterns to separate humans from bots. It drops into a site with two lines of code.</p>
-        <div class="tags"><span>Cloudflare Turnstile</span><span>Fraud prevention</span><span>MIT license</span></div>
-        <div class="btns"><a class="btn primary" href="https://botdetect.live">botdetect.live →</a></div>
-      </article>
-    </div>
+        <p class="uses">Cloudflare Turnstile, fraud prevention, MIT license</p>
+        <div class="links"><a href="https://botdetect.live">Visit botdetect.live</a></div>
+      </div>
+    </article>
   </section>
 
-  <section class="block" id="about">
+  <section class="sec" id="about">
+    <div class="sec-head"><h2>About</h2></div>
     <div class="about">
-      <h2>About</h2>
+      <p class="open">I'm open to opportunities that align with keeping people safe online and helping others.</p>
       <div>
         <p>I'm a no-code developer working across cybersecurity, AI, and OSINT. I build and ship my own products end to end, from detection engines and bot defense to privacy tools that put people back in control of their data.</p>
-        <p>I'm open to opportunities that align with keeping people safe online and helping others.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="contact">
-    <div class="contact">
-      <div>
-        <h2>Let's talk.</h2>
-        <p>Questions about a product, a collaboration, or a project? Reach out.</p>
-      </div>
-      <div class="btns">
-        <a class="btn dark" href="mailto:matt.porter@echo-trace.com" id="email">matt.porter@echo-trace.com</a>
-        <button class="btn" type="button" id="copy-email">Copy email</button>
-        <a class="btn" href="https://github.com/MPorter-7">GitHub</a>
       </div>
     </div>
   </section>
 </div>
 </main>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div>
+    <h2>Let's talk.</h2>
+    <p>Questions about a product, a collaboration, or a project? Send me an email.</p>
+  </div>
+  <div>
+    <a class="mail" href="mailto:matt.porter@echo-trace.com" id="email">matt.porter@echo-trace.com</a>
+    <div class="actions">
+      <button class="btn" type="button" id="copy-email">Copy email</button>
+      <a class="btn" href="https://github.com/MPorter-7">GitHub</a>
+    </div>
+  </div>
+</div></section>
 
 <footer><div class="wrap"><span>© 2026 Matt Porter</span><span>Built independently</span></div></footer>
 
@@ -176,8 +227,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 document.getElementById('copy-email').addEventListener('click', function(){
   var b=this, e='matt.porter@echo-trace.com';
   function done(t){b.textContent=t;setTimeout(function(){b.textContent='Copy email'},2000)}
-  try{navigator.clipboard.writeText(e).then(function(){done('Copied')},function(){sel()})}catch(x){sel()}
   function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('email'));var w=getSelection();w.removeAllRanges();w.addRange(r);done('Selected, press Ctrl+C')}
+  try{navigator.clipboard.writeText(e).then(function(){done('Copied')},sel)}catch(x){sel()}
 });
 </script>
 </body>
