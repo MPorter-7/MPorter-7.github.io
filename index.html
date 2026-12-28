@@ -11,86 +11,102 @@
 <title>Matt Porter</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 :root{
-  --paper:#EDF1F3; --paper-2:#E1E7EA;
-  --ink:#0E2540; --ink-2:#3B4F66; --ink-3:#66778A;
-  --rule:#C3CDD5;
-  --red:#C8202E; --blue:#1F4E9C; --yellow:#F2C230; --white:#FFFFFF;
+  color-scheme:dark;
+  --bg:#0A1A30; --bg-2:#0E2240; --panel:#132B4D; --panel-2:#183460;
+  --ink:#EAF0F7; --ink-2:#B3C2D6; --ink-3:#8496AE;
+  --rule:#22406B;
+  --shield:#5CC8FF; --safe:#3DD68C; --warn:#F5B638; --danger:#FF6B6B;
   --font:'Archivo',ui-sans-serif,system-ui,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--font);font-variation-settings:"wdth" 100}
-a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{color:var(--red)}
-:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:2px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.6 var(--font);
+  background-image:linear-gradient(var(--bg-2) 1px,transparent 1px),linear-gradient(90deg,var(--bg-2) 1px,transparent 1px);
+  background-size:48px 48px;background-attachment:fixed}
+a{color:var(--shield);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--ink)}
+:focus-visible{outline:3px solid var(--shield);outline-offset:3px;border-radius:2px}
 .wrap{max-width:1160px;margin:0 auto;padding-inline:clamp(18px,5vw,64px)}
 
-/* header */
-.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:22px}
-.name{font-weight:700;font-stretch:125%;font-variation-settings:"wdth" 125;color:var(--ink);text-decoration:none;font-size:17px;letter-spacing:.01em}
+.top{background:rgba(10,26,48,.92);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-block:20px}
+.name{font-weight:700;font-variation-settings:"wdth" 125;color:var(--ink);text-decoration:none;font-size:17px}
 nav{display:flex;gap:clamp(14px,3vw,30px);flex-wrap:wrap;font-size:16px}
 nav a{color:var(--ink-2);text-decoration:none;padding-block:6px}
 nav a:hover{color:var(--ink);text-decoration:underline}
 
-/* hero */
-.hero{padding-block:clamp(40px,8vw,96px) clamp(56px,9vw,112px)}
-h1{margin:0;font-weight:800;font-size:clamp(44px,8.2vw,108px);line-height:.95;letter-spacing:-.02em;font-variation-settings:"wdth" 118;max-width:13ch;text-wrap:balance}
-.lede{margin:clamp(22px,3vw,32px) 0 0;font-size:clamp(19px,2.1vw,23px);color:var(--ink-2);max-width:46ch}
+.hero{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,5vw,64px);align-items:center;padding-block:clamp(48px,8vw,104px)}
+h1{margin:0;font-weight:800;font-size:clamp(42px,6.4vw,84px);line-height:.98;letter-spacing:-.02em;font-variation-settings:"wdth" 116;text-wrap:balance}
+.lede{margin:24px 0 0;font-size:clamp(19px,2vw,22px);color:var(--ink-2);max-width:44ch}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font:600 16px var(--font);text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;border-radius:3px;cursor:pointer}
-.btn:hover{background:var(--ink);color:var(--paper)}
-.btn.solid{background:var(--ink);color:var(--paper)}
-.btn.solid:hover{background:var(--blue);border-color:var(--blue);color:var(--white)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font:600 16px var(--font);text-decoration:none;border:2px solid var(--ink-3);color:var(--ink);background:transparent;border-radius:4px;cursor:pointer}
+.btn:hover{border-color:var(--ink);color:var(--ink)}
+.btn.solid{background:var(--shield);border-color:var(--shield);color:#06172B}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink);color:#06172B}
+
+/* the scan panel */
+.scan{background:var(--panel);border:1px solid var(--rule);border-radius:10px;overflow:hidden;box-shadow:0 24px 60px -30px #000}
+.scan-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px solid var(--rule);font-size:14px;color:var(--ink-3)}
+.scan-top strong{color:var(--ink);font-weight:600}
+.msg{margin:18px;padding:16px 18px;background:var(--bg);border-radius:14px 14px 14px 4px;font:400 15px/1.7 var(--mono);color:var(--ink)}
+.msg .from{display:block;color:var(--ink-3);font-size:13px;margin-bottom:6px}
+.hit{border-bottom:2px solid transparent;transition:background .35s,border-color .35s}
+.hit.on{background:rgba(245,182,56,.16);border-color:var(--warn)}
+.hit.bad.on{background:rgba(255,107,107,.16);border-color:var(--danger)}
+.findings{list-style:none;margin:0;padding:0 18px 6px}
+.findings li{display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid var(--rule);font-size:15px;color:var(--ink-2);opacity:.25;transition:opacity .35s}
+.findings li.on{opacity:1}
+.findings li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--warn);transform:translateY(-1px)}
+.findings li.bad::before{background:var(--danger)}
+.verdict{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:8px;padding:16px 18px;background:var(--panel-2);border-top:1px solid var(--rule)}
+.verdict p{margin:0;font-weight:700;font-size:17px;color:var(--ink-3)}
+.verdict.on p{color:var(--danger)}
+.verdict button{background:none;border:1px solid var(--ink-3);color:var(--ink-2);font:500 14px var(--font);padding:7px 14px;border-radius:4px;cursor:pointer}
+.verdict button:hover{color:var(--ink);border-color:var(--ink)}
+.scan-note{margin:12px 2px 0;font-size:14px;color:var(--ink-3)}
 
 /* sections */
 .sec{padding-bottom:clamp(64px,9vw,112px)}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:3px solid var(--ink);padding-top:18px;margin-bottom:8px}
-h2{margin:0;font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.1;font-variation-settings:"wdth" 118;letter-spacing:-.01em}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:2px solid var(--shield);padding-top:18px;margin-bottom:8px}
+h2{margin:0;font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.1;font-variation-settings:"wdth" 116;letter-spacing:-.01em}
 .count{font-size:16px;color:var(--ink-3)}
-
-/* project rows */
 .project{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);padding-block:clamp(28px,4vw,44px);border-bottom:1px solid var(--rule)}
 .project:last-child{border-bottom:0}
-.id{display:block}
 h3{margin:0;font-weight:700;font-size:clamp(26px,3vw,34px);line-height:1.1;font-variation-settings:"wdth" 110}
-.kind{margin:6px 0 0;font-size:16px;color:var(--ink-3)}
+.kind{margin:8px 0 0;font-size:16px;color:var(--ink-3);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.live{display:inline-flex;align-items:center;gap:6px;padding:2px 10px;border-radius:999px;background:rgba(61,214,140,.12);color:var(--safe);font-size:14px;font-weight:600}
+.live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--safe)}
 .body p{margin:0;color:var(--ink-2);max-width:58ch}
-.body .uses{margin:14px 0 0;font-size:15px;color:var(--ink-3)}
+.body .uses{margin:14px 0 0;font:400 14px var(--mono);color:var(--ink-3)}
 .links{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:18px;font-weight:600}
-.project.lead{grid-template-columns:1fr;background:var(--white);border:0;border-left:8px solid var(--blue);padding:clamp(26px,4vw,48px);margin-block:24px 8px}
-.project.lead .project.lead h3{font-size:clamp(30px,5vw,56px)}
-.project.lead{gap:20px}
+.project.lead{grid-template-columns:1fr;gap:20px;background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--shield);border-radius:6px;padding:clamp(26px,4vw,48px);margin-block:24px 8px}
+.project.lead h3{font-size:clamp(30px,5vw,56px)}
 .project.lead .body p:not(.uses){font-size:clamp(18px,1.8vw,21px)}
 
-/* about */
 .about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(20px,4vw,56px);padding-top:24px}
 .about p{margin:0 0 18px;color:var(--ink-2);max-width:58ch}
 .about p.open{color:var(--ink);font-weight:600;font-size:clamp(19px,2vw,22px);line-height:1.45}
 
-/* contact */
-.contact{background:var(--ink);color:var(--paper)}
+.contact{background:var(--panel);border-top:1px solid var(--rule)}
 .contact .wrap{padding-block:clamp(56px,8vw,96px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(20px,4vw,56px);align-items:end}
-.contact h2{color:var(--white)}
-.contact p{margin:12px 0 0;color:#B7C4D2;max-width:40ch}
-.mail{display:block;font-weight:700;font-size:clamp(22px,3.4vw,38px);line-height:1.15;color:var(--yellow);text-decoration:none;word-break:break-word;font-variation-settings:"wdth" 105}
-.mail:hover{color:var(--white);text-decoration:underline}
+.contact p{margin:12px 0 0;color:var(--ink-2);max-width:40ch}
+.mail{display:block;font-weight:700;font-size:clamp(22px,3.4vw,38px);line-height:1.15;color:var(--shield);text-decoration:none;word-break:break-word}
+.mail:hover{color:var(--ink);text-decoration:underline}
 .contact .actions{margin-top:22px}
-.contact .btn{border-color:var(--paper);color:var(--paper)}
-.contact .btn:hover{background:var(--paper);color:var(--ink)}
-footer{background:var(--ink);color:#8FA0B2;border-top:1px solid #23395A}
+footer{background:var(--panel);color:var(--ink-3);border-top:1px solid var(--rule)}
 footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-block:24px;font-size:15px}
 
-@media (max-width:760px){
-  .project,.about,.contact .wrap{grid-template-columns:1fr}
-  }
+@media (max-width:860px){ .hero{grid-template-columns:1fr} }
+@media (max-width:760px){ .project,.about,.contact .wrap{grid-template-columns:1fr} }
+@media (prefers-reduced-motion:reduce){ .hit,.findings li{transition:none} }
 </style>
 </head>
 <body>
-
 <header class="top"><div class="wrap">
   <a class="name" href="#top">Matt Porter</a>
   <nav aria-label="Main">
@@ -104,11 +120,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 <main id="top">
 <div class="wrap">
   <section class="hero">
-    <h1>I build tools that spot threats and protect people.</h1>
-    <p class="lede">No-code developer building AI security tools and privacy-first apps. Here's everything I've built.</p>
-    <div class="actions">
-      <a class="btn solid" href="#work">See the projects</a>
-      <a class="btn" href="https://github.com/MPorter-7">GitHub profile</a>
+    <div>
+      <h1>I build tools that spot threats and protect people.</h1>
+      <p class="lede">No-code developer building AI security tools and privacy-first apps. Here's everything I've built.</p>
+      <div class="actions">
+        <a class="btn solid" href="#work">See the projects</a>
+        <a class="btn" href="https://github.com/MPorter-7">GitHub profile</a>
+      </div>
+    </div>
+    <div>
+      <div class="scan" aria-label="Example of a text message being checked for scam warning signs">
+        <div class="scan-top"><strong>Checking a text message</strong><span>Example</span></div>
+        <p class="msg"><span class="from">From +1 (555) 014-2290</span>USPS: Your package is on hold. Pay the <span class="hit" data-i="0">$1.99 redelivery fee</span> <span class="hit" data-i="1">within 24 hours</span>: <span class="hit bad" data-i="2">usps-redeliver-help.co</span></p>
+        <ul class="findings">
+          <li data-i="0">Asks for a payment by text</li>
+          <li data-i="1">Pressure to act fast</li>
+          <li class="bad" data-i="2">Link is not a real USPS address</li>
+        </ul>
+        <div class="verdict"><p>Likely a scam. Don't tap the link.</p><button type="button" id="replay">Check again</button></div>
+      </div>
+      <p class="scan-note">The kind of warning signs ThreatShield Alpha looks for.</p>
     </div>
   </section>
 
@@ -117,7 +148,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
     <article class="project lead">
       <div class="id">
-        <div><h3>ThreatShield Alpha</h3><p class="kind">Free scam checker</p></div>
+        <div><h3>ThreatShield Alpha</h3><p class="kind"><span class="live">Live</span>Free scam checker</p></div>
       </div>
       <div class="body">
         <p>Check a suspicious link, message or website, find out whether an unfamiliar business is real, and get clear next steps when something is off.</p>
@@ -128,7 +159,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
     <article class="project">
       <div class="id">
-        <div><h3>EchoTrace</h3><p class="kind">Privacy app</p></div>
+        <div><h3>EchoTrace</h3><p class="kind"><span class="live">Live</span>Privacy app</p></div>
       </div>
       <div class="body">
         <p>A privacy-first workspace for piecing your own digital history back together: a private timeline, guided public search, and full data export or deletion. Built for self-recovery, not surveillance.</p>
@@ -139,7 +170,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 
     <article class="project">
       <div class="id">
-        <div><h3>HarborLight</h3><p class="kind">Healing and support</p></div>
+        <div><h3>HarborLight</h3><p class="kind"><span class="live">Live</span>Healing and support</p></div>
       </div>
       <div class="body">
         <p>A quiet place to heal from trauma, grief, heartbreak, or emotional abuse. Twelve guided healing paths, a private journal, a boundaries tool, and a gentle guide that listens and reflects without diagnosing.</p>
@@ -153,7 +184,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
     <div class="sec-head"><h2>Bot defense</h2><span class="count">1 live website</span></div>
     <article class="project">
       <div class="id">
-        <div><h3>Universal Bot Detector</h3><p class="kind">Developer tool</p></div>
+        <div><h3>Universal Bot Detector</h3><p class="kind"><span class="live">Live</span>Developer tool</p></div>
       </div>
       <div class="body">
         <p>Three-layer bot detection that combines Cloudflare Turnstile, behavioral analysis and timing patterns to separate humans from bots. It drops into a site with two lines of code.</p>
@@ -198,6 +229,21 @@ document.getElementById('copy-email').addEventListener('click', function(){
   function sel(){var r=document.createRange();r.selectNodeContents(document.getElementById('email'));var w=getSelection();w.removeAllRanges();w.addRange(r);done('Selected, press Ctrl+C')}
   try{navigator.clipboard.writeText(e).then(function(){done('Copied')},sel)}catch(x){sel()}
 });
+(function(){
+  var items=document.querySelectorAll('.scan [data-i]'), verdict=document.querySelector('.verdict');
+  var still=matchMedia('(prefers-reduced-motion: reduce)').matches, timers=[];
+  function run(){
+    timers.forEach(clearTimeout); timers=[];
+    items.forEach(function(el){el.classList.remove('on')}); verdict.classList.remove('on');
+    if(still){items.forEach(function(el){el.classList.add('on')});verdict.classList.add('on');return}
+    [0,1,2].forEach(function(n){timers.push(setTimeout(function(){
+      document.querySelectorAll('.scan [data-i="'+n+'"]').forEach(function(el){el.classList.add('on')});
+    },500+n*700))});
+    timers.push(setTimeout(function(){verdict.classList.add('on')},500+3*700));
+  }
+  document.getElementById('replay').addEventListener('click',run);
+  run();
+})();
 </script>
 </body>
 </html>
